@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "PixelLens Pro",
+  "version": "3.1.0",
+  "description": "AI-powered UI/UX QA tool — auto-captures your site and compares against Figma design",
+  "permissions": ["activeTab", "storage", "tabs", "scripting"],
+  "host_permissions": ["http://localhost:3000/*", "http://localhost:5173/*", "http://localhost:8080/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
